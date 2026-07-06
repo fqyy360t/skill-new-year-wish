@@ -1,0 +1,566 @@
+body {
+  margin: 0;
+  background-image: url('bg/0e1082d68466441c8795500a0a4415f7.jpeg~tplv-a9rns2rl98-image_pre_watermark_1_6b.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+  font-family: Monospace;
+  font-size: 13px;
+  line-height: 24px;
+  overscroll-behavior: none;
+  overflow: hidden;
+}
+
+/* 跑马灯样式 */
+.marquee-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.marquee-item {
+  position: absolute;
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffb3ba; /* 马卡龙粉 */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  letter-spacing: 2px;
+  font-family: "Microsoft YaHei", "SimHei", sans-serif;
+  padding: 8px 16px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  animation: scrollLeft 15s linear infinite;
+  pointer-events: auto;
+  cursor: pointer;
+  white-space: nowrap;
+  left: 100vw; /* 从屏幕右侧开始 */
+}
+
+/* 马卡龙色系文字颜色 */
+.marquee-item:nth-child(1) { color: #ffb3ba; } /* 粉色 */
+.marquee-item:nth-child(2) { color: #ffdfba; } /* 橙色 */
+.marquee-item:nth-child(3) { color: #ffffba; } /* 黄色 */
+.marquee-item:nth-child(4) { color: #baffc9; } /* 绿色 */
+.marquee-item:nth-child(5) { color: #bae1ff; } /* 蓝色 */
+.marquee-item:nth-child(6) { color: #e0bbe4; } /* 紫色 */
+.marquee-item:nth-child(7) { color: #957dad; } /* 深紫 */
+.marquee-item:nth-child(8) { color: #fec8d8; } /* 浅粉 */
+.marquee-item:nth-child(9) { color: #d291bc; } /* 玫瑰色 */
+.marquee-item:nth-child(10) { color: #90c695; } /* 薄荷绿 */
+.marquee-item:nth-child(11) { color: #7d98a1; } /* 蓝绿 */
+.marquee-item:nth-child(12) { color: #c499c2; } /* 淡紫 */
+.marquee-item:nth-child(13) { color: #f7c59f; } /* 珊瑚色 */
+.marquee-item:nth-child(14) { color: #6a0572; } /* 深紫 */
+.marquee-item:nth-child(15) { color: #ab83a1; } /* 灰紫 */
+.marquee-item:nth-child(16) { color: #939faa; } /* 蓝灰 */
+.marquee-item:nth-child(17) { color: #a4c5c6; } /* 青蓝 */
+.marquee-item:nth-child(18) { color: #7fcdcd; } /* 蓝绿 */
+.marquee-item:nth-child(19) { color: #2a52be; } /* 深蓝 */
+.marquee-item:nth-child(20) { color: #343434; } /* 深灰 */
+
+.marquee-item:hover {
+  transform: scale(1.1);
+  animation-play-state: paused;
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-100vw);
+    opacity: 0;
+  }
+}
+
+/* 调整动画持续时间和延迟，使滚动更美观 */
+.marquee-item {
+  animation-duration: 25s;
+}
+
+/* 随机位置和延迟 */
+.marquee-item:nth-child(1) { top: 10%; animation-delay: 0s; animation-duration: 20s; }
+.marquee-item:nth-child(2) { top: 20%; animation-delay: 1s; animation-duration: 22s; }
+.marquee-item:nth-child(3) { top: 30%; animation-delay: 2s; animation-duration: 18s; }
+.marquee-item:nth-child(4) { top: 40%; animation-delay: 3s; animation-duration: 24s; }
+.marquee-item:nth-child(5) { top: 50%; animation-delay: 4s; animation-duration: 21s; }
+.marquee-item:nth-child(6) { top: 60%; animation-delay: 5s; animation-duration: 23s; }
+.marquee-item:nth-child(7) { top: 70%; animation-delay: 6s; animation-duration: 19s; }
+.marquee-item:nth-child(8) { top: 80%; animation-delay: 7s; animation-duration: 25s; }
+.marquee-item:nth-child(9) { top: 15%; animation-delay: 8s; animation-duration: 20s; }
+.marquee-item:nth-child(10) { top: 25%; animation-delay: 9s; animation-duration: 22s; }
+.marquee-item:nth-child(11) { top: 35%; animation-delay: 10s; animation-duration: 18s; }
+.marquee-item:nth-child(12) { top: 45%; animation-delay: 11s; animation-duration: 24s; }
+.marquee-item:nth-child(13) { top: 55%; animation-delay: 12s; animation-duration: 21s; }
+.marquee-item:nth-child(14) { top: 65%; animation-delay: 13s; animation-duration: 23s; }
+.marquee-item:nth-child(15) { top: 75%; animation-delay: 14s; animation-duration: 19s; }
+.marquee-item:nth-child(16) { top: 85%; animation-delay: 15s; animation-duration: 25s; }
+.marquee-item:nth-child(17) { top: 20%; animation-delay: 16s; animation-duration: 20s; }
+.marquee-item:nth-child(18) { top: 30%; animation-delay: 17s; animation-duration: 22s; }
+.marquee-item:nth-child(19) { top: 40%; animation-delay: 18s; animation-duration: 18s; }
+.marquee-item:nth-child(20) { top: 50%; animation-delay: 19s; animation-duration: 24s; }
+
+a {
+  color: #ff0;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+#info {
+  position: absolute;
+  top: 0px;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  pointer-events: none;
+  z-index: 1; /* TODO Solve this in HTML */
+}
+
+a,
+button,
+input,
+select {
+  pointer-events: auto;
+}
+
+.dg.ac {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  z-index: 2 !important; /* TODO Solve this in HTML */
+}
+
+#overlay {
+  position: absolute;
+  font-size: 16px;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+#overlay button {
+  background: transparent;
+  border: 0;
+  border: 1px solid rgb(255, 255, 255);
+  border-radius: 4px;
+  color: #ffffff;
+  padding: 12px 18px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+#notSupported {
+  width: 50%;
+  margin: auto;
+  background-color: #f00;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+a {
+  color: #8ff;
+}
+
+#menu {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+#container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.element {
+  width: 120px;
+  height: 160px;
+  box-shadow: 0px 0px 12px rgba(255, 215, 0, 0.5);
+  border: 2px solid rgba(255, 215, 0, 0.75);
+  border-radius: 8px;
+  font-family: Helvetica, sans-serif;
+  text-align: center;
+  line-height: normal;
+  cursor: default;
+  background: linear-gradient(135deg, #ff4757 0%, #c8102e 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.element::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  animation: shine 3s ease-in-out infinite;
+}
+
+@keyframes shine {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(180deg); }
+}
+
+.element:hover {
+  box-shadow: 0px 0px 20px rgba(255, 215, 0, 0.8);
+  border: 2px solid rgba(255, 215, 0, 1);
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.element .number {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 12px;
+  color: rgba(255, 215, 0, 0.8);
+}
+
+.element .symbol {
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  font-size: 60px;
+  font-weight: bold;
+  color: rgba(255, 215, 0, 0.9);
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+.element .symbol {
+  text-align: center;
+}
+
+.element .symbol img {
+  position: relative;
+  transform: scale(0);
+  opacity: 0;
+  transition-duration: 0.6s;
+  width: calc(100% - 2px);
+  height: auto;
+}
+
+.element .details {
+  transition-duration: 0.6s;
+  opacity: 0;
+  position: absolute;
+  bottom: 15px;
+  left: 0px;
+  right: 0px;
+  font-size: 12px;
+  color: rgba(255, 215, 0, 0.8);
+}
+
+button {
+  color: rgba(255, 215, 0, 0.8);
+  background: transparent;
+  outline: 1px solid rgba(255, 215, 0, 0.8);
+  border: 0px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: rgba(255, 215, 0, 0.3);
+}
+
+button:active {
+  color: #000000;
+  background-color: rgba(255, 215, 0, 0.8);
+}
+
+/* 祝福上墙功能样式 */
+#wish-wall-container {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 1001;
+  pointer-events: auto;
+}
+
+#wish-wall-btn {
+  background: rgba(255, 107, 107, 0.8);
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+#wish-wall-btn:hover {
+  background: rgba(255, 107, 107, 1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+}
+
+#wish-wall-form {
+  background: rgba(255, 255, 255, 0.95);
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 250px;
+}
+
+#wish-text {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#wish-image {
+  padding: 5px;
+}
+
+#submit-wish, #cancel-wish {
+  background: rgba(255, 107, 107, 0.8);
+  color: white;
+  border: 1px solid #ffd700;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#submit-wish:hover, #cancel-wish:hover {
+  background: rgba(255, 107, 107, 1);
+  transform: translateY(-1px);
+}
+
+/* 图片放大查看弹窗样式 */
+#image-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2000;
+  pointer-events: auto;
+}
+
+#modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+#modal-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  opacity: 0;
+  transition: all 0.3s ease;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+#image-modal.show #modal-overlay {
+  opacity: 1;
+}
+
+#image-modal.show #modal-content {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+#modal-image {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+#modal-close {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 107, 107, 0.9);
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 26px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#modal-close:hover {
+  background: rgba(255, 107, 107, 1);
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+/* 抽签功能样式 */
+#fortune-container {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1001;
+  pointer-events: auto;
+}
+
+#fortune-btn {
+  background: rgba(255, 107, 107, 0.8);
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 8px;
+  padding: 16px 32px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+#fortune-btn:hover {
+  background: rgba(255, 107, 107, 1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+}
+
+#fortune-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2001;
+  pointer-events: auto;
+}
+
+#fortune-modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+#fortune-modal-content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  opacity: 0;
+  transition: all 0.3s ease;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+#fortune-modal.show #fortune-modal-overlay {
+  opacity: 1;
+}
+
+#fortune-modal.show #fortune-modal-content {
+  transform: translate(-50%, -50%) scale(1);
+  opacity: 1;
+}
+
+#fortune-svg {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+#fortune-close {
+  position: absolute;
+  top: -30px;
+  right: -30px;
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 107, 107, 0.9);
+  color: white;
+  border: 2px solid #ffd700;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 26px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#fortune-close:hover {
+  background: rgba(255, 107, 107, 1);
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
+}
+
+/* 抽签按钮样式 */
+#fortune-svg rect:last-of-type {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#fortune-svg rect:last-of-type:hover {
+  fill: #FF6B6B;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.5);
+}
